@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo Catálogo Digital | Projetos Disruptivos</title>
+  <meta name="description" content="Demonstração de catálogo digital para lojas, comércios e distribuidoras com pedidos pelo WhatsApp." />
+  <meta name="theme-color" content="#0b1220" />
+  <!-- WhatsApp oficial configurado em todos os links wa.me: 5562984498565 -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="demo-page bg-white text-ink-900 font-sans antialiased selection:bg-brand-200">
+
+  <!-- ============ FAIXA DE DEMONSTRAÇÃO ============ -->
+  <div class="fixed top-0 inset-x-0 z-[60] bg-ink-900 text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-3 text-[11px] sm:text-xs">
+      <p class="flex items-center gap-2 min-w-0">
+        <span class="hidden sm:block w-1.5 h-1.5 rounded-full bg-brand-300 shrink-0"></span>
+        <span class="truncate"><strong class="font-extrabold">Modo Demonstração</strong> <span class="text-white/60">| Modelo desenvolvido por Projetos Disruptivos |</span></span>
+      </p>
+      <a href="../index.html" class="shrink-0 font-extrabold text-brand-300 hover:text-white transition-colors">← <span class="hidden sm:inline">Voltar para o site principal</span><span class="sm:hidden">Voltar</span></a>
+    </div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="mainHeader" class="fixed top-10 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/70 transition-shadow">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-[72px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-brand-600 text-xl shadow-lg shadow-brand-600/20" aria-hidden="true">🛒</span>
+        <span class="leading-tight">
+          <span class="block font-extrabold text-[15px] tracking-tight">Vitrine+</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">Catálogo Digital</span>
+        </span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#categorias" class="hover:text-brand-700 transition-colors">Categorias</a>
+        <a href="#produtos" class="hover:text-brand-700 transition-colors">Produtos</a>
+        <a href="#como-funciona" class="hover:text-brand-700 transition-colors">Como funciona</a>
+        <a href="#contato" class="hover:text-brand-700 transition-colors">Contato</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- WhatsApp oficial: 5562984498565 -->
+        <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-700 transition-colors">Fazer pedido</a>
+        <button id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu" class="grid place-items-center w-10 h-10 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden">
+          <svg id="iconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="iconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5 hidden"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pb-5 pt-2">
+      <a href="#categorias" class="block py-3 text-sm font-semibold text-slate-700">Categorias</a>
+      <a href="#produtos" class="block py-3 text-sm font-semibold text-slate-700">Produtos</a>
+      <a href="#como-funciona" class="block py-3 text-sm font-semibold text-slate-700">Como funciona</a>
+      <a href="#contato" class="block py-3 text-sm font-semibold text-slate-700">Contato</a>
+      <!-- WhatsApp oficial: 5562984498565 -->
+      <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="mt-2 block rounded-xl bg-brand-600 px-4 py-3 text-center text-sm font-bold text-white">Fazer pedido</a>
+    </div>
+  </header>
+
+  <main id="top" class="pt-[104px] md:pt-[112px]">
+
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/70 via-white to-white">
+      <div class="pointer-events-none absolute -top-28 -right-32 w-[30rem] h-[30rem] rounded-full bg-brand-200/30 blur-3xl"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20">
+        <div class="reveal max-w-3xl">
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3.5 py-1.5 text-xs font-bold text-brand-800 shadow-sm">Vitrine aberta · Peça pelo WhatsApp</span>
+          <h1 class="mt-6 text-[2.1rem] leading-[1.13] sm:text-5xl font-extrabold tracking-tight">Encontre o que precisa. <span class="text-brand-600">Peça pelo WhatsApp.</span></h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">Escolha uma categoria, veja os produtos e mande uma mensagem. Simples assim, sem cadastro e sem complicação.</p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#produtos" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-4 text-sm sm:text-base font-bold text-white hover:bg-brand-700 transition-colors">Ver produtos</a>
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-xl border-2 border-slate-200 bg-white px-6 py-4 text-sm sm:text-base font-bold text-slate-800 hover:border-brand-300 hover:bg-brand-50 transition-colors">Falar com a loja</a>
+          </div>
+        </div>
+
+        <div class="reveal mt-12 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+          <div class="rounded-2xl bg-white ring-1 ring-slate-200 p-4 sm:p-5">
+            <span class="text-2xl" aria-hidden="true">📂</span>
+            <p class="mt-3 text-xs sm:text-sm font-extrabold">Categorias claras</p>
+          </div>
+          <div class="rounded-2xl bg-white ring-1 ring-slate-200 p-4 sm:p-5">
+            <span class="text-2xl" aria-hidden="true">📱</span>
+            <p class="mt-3 text-xs sm:text-sm font-extrabold">Pedido no celular</p>
+          </div>
+          <div class="rounded-2xl bg-white ring-1 ring-slate-200 p-4 sm:p-5">
+            <span class="text-2xl" aria-hidden="true">🚚</span>
+            <p class="mt-3 text-xs sm:text-sm font-extrabold">Entrega ou retirada</p>
+          </div>
+          <div class="rounded-2xl bg-white ring-1 ring-slate-200 p-4 sm:p-5">
+            <span class="text-2xl" aria-hidden="true">💬</span>
+            <p class="mt-3 text-xs sm:text-sm font-extrabold">Valor combinado direto</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FILTRO + PRODUTOS ============ -->
+    <section id="produtos" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <div>
+            <span id="categorias" class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand-700">Nossa vitrine</span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Produtos para o seu dia</h2>
+            <p class="mt-3 text-slate-600">Produtos ilustrativos deste modelo: substitua pelo seu catálogo real.</p>
+          </div>
+          <p class="text-sm font-bold text-slate-500"><span id="resultado">8 itens</span> encontrados</p>
+        </div>
+
+        <div class="reveal mt-8 flex flex-wrap gap-2">
+          <button type="button" data-filter="todos" aria-pressed="true" class="rounded-full bg-brand-600 px-4 py-2 text-sm font-bold text-white transition-colors">Todos</button>
+          <button type="button" data-filter="alimentos" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-bold text-slate-600 ring-1 ring-slate-200 hover:ring-brand-300 transition-colors">Alimentos</button>
+          <button type="button" data-filter="limpeza" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-bold text-slate-600 ring-1 ring-slate-200 hover:ring-brand-300 transition-colors">Limpeza</button>
+          <button type="button" data-filter="higiene" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-bold text-slate-600 ring-1 ring-slate-200 hover:ring-brand-300 transition-colors">Higiene</button>
+          <button type="button" data-filter="bebidas" aria-pressed="false" class="rounded-full bg-white px-4 py-2 text-sm font-bold text-slate-600 ring-1 ring-slate-200 hover:ring-brand-300 transition-colors">Bebidas</button>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+          <article data-category="alimentos" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-blue-50 to-sky-100 text-5xl" aria-hidden="true">☕</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Alimentos</p>
+              <h3 class="mt-1 font-extrabold">Café especial 500g</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Caf%C3%A9%20especial%20500g" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="alimentos" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-sky-50 to-blue-100 text-5xl" aria-hidden="true">🌾</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Alimentos</p>
+              <h3 class="mt-1 font-extrabold">Arroz integral 1kg</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Arroz%20integral%201kg" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="limpeza" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-sky-50 to-blue-100 text-5xl" aria-hidden="true">🧴</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Limpeza</p>
+              <h3 class="mt-1 font-extrabold">Detergente líquido 500ml</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Detergente%20l%C3%ADquido%20500ml" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="limpeza" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-slate-50 to-slate-200 text-5xl" aria-hidden="true">🧻</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Limpeza</p>
+              <h3 class="mt-1 font-extrabold">Papel higiênico 12 un.</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Papel%20higi%C3%AAnico%2012%20un." target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="higiene" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-pink-50 to-rose-100 text-5xl" aria-hidden="true">🧼</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Higiene</p>
+              <h3 class="mt-1 font-extrabold">Sabonete líquido 300ml</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Sabonete%20l%C3%ADquido%20300ml" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="bebidas" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-cyan-50 to-sky-100 text-5xl" aria-hidden="true">💧</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Bebidas</p>
+              <h3 class="mt-1 font-extrabold">Água mineral 500ml</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20%C3%81gua%20mineral%20500ml" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="bebidas" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-red-50 to-orange-100 text-5xl" aria-hidden="true">🥤</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Bebidas</p>
+              <h3 class="mt-1 font-extrabold">Refrigerante 2L</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20Refrigerante%202L" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article data-category="alimentos" class="reveal rounded-3xl border border-slate-200 overflow-hidden flex flex-col hover:shadow-soft transition-shadow">
+            <div class="h-36 grid place-items-center bg-gradient-to-br from-indigo-50 to-blue-100 text-5xl" aria-hidden="true">🫒</div>
+            <div class="p-5 flex flex-col flex-1">
+              <p class="text-[10px] font-extrabold uppercase tracking-widest text-brand-700">Alimentos</p>
+              <h3 class="mt-1 font-extrabold">Óleo de cozinha 1L</h3>
+              <p class="mt-1 text-xs text-slate-500">Valor combinado no WhatsApp</p>
+              <!-- WhatsApp oficial: 5562984498565 -->
+              <a href="https://wa.me/5562984498565?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre:%20%C3%93leo%20de%20cozinha%201L" target="_blank" rel="noopener noreferrer" class="mt-auto pt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-brand-700 transition-colors">Pedir pelo WhatsApp <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO FUNCIONA ============ -->
+    <section id="como-funciona" class="py-16 md:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand-700">Como funciona</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Escolhe, chama e combina.</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">O catálogo faz o trabalho de mostrar. O WhatsApp faz o trabalho de vender. Você só responde a mensagem.</p>
+          <ul class="mt-7 space-y-3 text-sm sm:text-base text-slate-700">
+            <li class="flex gap-3"><span class="text-brand-600 font-extrabold">✓</span> Cliente encontra o produto pelo celular.</li>
+            <li class="flex gap-3"><span class="text-brand-600 font-extrabold">✓</span> Clica em “Pedir pelo WhatsApp”.</li>
+            <li class="flex gap-3"><span class="text-brand-600 font-extrabold">✓</span> Você confirma valor, entrega ou retirada.</li>
+          </ul>
+        </div>
+        <div class="reveal rounded-3xl bg-white ring-1 ring-slate-200 p-6 sm:p-8 shadow-soft">
+          <div class="rounded-2xl bg-slate-50 p-5">
+            <div class="flex items-center gap-3">
+              <span class="grid place-items-center w-10 h-10 rounded-xl bg-brand-100 text-xl" aria-hidden="true">🛒</span>
+              <div>
+                <p class="text-xs font-extrabold">Mensagem que chega para você</p>
+                <p class="text-[11px] text-slate-500">Exemplo ilustrativo</p>
+              </div>
+            </div>
+            <div class="mt-4 rounded-xl bg-white ring-1 ring-slate-200 p-4 text-xs text-slate-600 leading-relaxed">
+              “Olá! Gostaria de informações sobre: Café especial 500g”
+            </div>
+          </div>
+          <!-- WhatsApp oficial: 5562984498565 -->
+          <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="mt-6 block rounded-xl bg-brand-600 px-5 py-3.5 text-center text-sm font-bold text-white hover:bg-brand-700 transition-colors">Testar o pedido pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section id="contato" class="bg-white py-16 md:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="reveal rounded-[2rem] bg-ink-900 text-white px-6 py-12 sm:px-12 sm:py-14">
+          <h2 class="text-3xl sm:text-4xl font-extrabold">Seu catálogo pode ser o próximo.</h2>
+          <p class="mt-4 text-slate-300">Conte o que você vende e adaptamos este modelo à sua loja.</p>
+          <!-- WhatsApp oficial: 5562984498565 -->
+          <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20criar%20um%20catálogo%20digital%20para%20minha%20loja." target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex items-center justify-center rounded-xl bg-brand-500 px-7 py-4 text-sm sm:text-base font-extrabold text-white hover:bg-brand-600 transition-colors">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="border-t border-slate-200 bg-slate-50 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="font-extrabold">Vitrine+ <span class="font-medium text-slate-500">| Catálogo Digital</span></p>
+      <p class="mt-2 text-xs text-slate-400">Modelo demonstrativo desenvolvido por Projetos Disruptivos · <a href="../index.html" class="font-bold text-brand-700 hover:underline">Voltar ao site principal</a></p>
+      <p class="mt-1 text-xs text-slate-400">© <span data-year>2026</span>. Produtos e valores ilustrativos deste modelo.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BOTÃO FLUTUANTE WHATSAPP ============ -->
+  <!-- WhatsApp oficial: 5562984498565 -->
+  <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 z-50 grid place-items-center w-14 h-14 rounded-full bg-brand-500 text-white shadow-xl shadow-brand-900/30 hover:bg-brand-600 active:scale-95 transition-all">
+    <span class="wa-ring absolute inset-0 rounded-full bg-brand-400" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="currentColor" class="relative w-7 h-7" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.2 8.2Zm4.5-6.14c-.25-.12-1.45-.72-1.67-.8-.22-.08-.38-.12-.54.12-.16.25-.62.8-.76.97-.14.16-.28.18-.52.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.01-.38.11-.5.11-.11.25-.28.37-.42.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.59 4.12 3.63.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.21-.57.21-1.06.14-1.16-.06-.11-.22-.16-.47-.28Z"/></svg>
+  </a>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script>
+    /* Filtro de categorias em JavaScript puro */
+    document.addEventListener('DOMContentLoaded', function () {
+      var buttons = document.querySelectorAll('[data-filter]');
+      var cards = document.querySelectorAll('[data-category]');
+      var counter = document.getElementById('resultado');
+
+      function applyFilter(filter) {
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var show = filter === 'todos' || card.getAttribute('data-category') === filter;
+          card.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+
+        buttons.forEach(function (button) {
+          var active = button.getAttribute('data-filter') === filter;
+          button.classList.toggle('bg-brand-600', active);
+          button.classList.toggle('text-white', active);
+          button.classList.toggle('bg-white', !active);
+          button.classList.toggle('text-slate-600', !active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+
+        if (counter) counter.textContent = visible + (visible === 1 ? ' item' : ' itens');
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          applyFilter(button.getAttribute('data-filter'));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

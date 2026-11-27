@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modelo Clínica Odontológica | Projetos Disruptivos</title>
+  <meta name="description" content="Demonstração de site para clínica odontológica e negócios da área da saúde." />
+  <meta name="theme-color" content="#0b1220" />
+  <!-- WhatsApp oficial configurado em todos os links wa.me: 5562984498565 -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="demo-page bg-white text-ink-900 font-sans antialiased selection:bg-brand-200">
+
+  <!-- ============ FAIXA DE DEMONSTRAÇÃO ============ -->
+  <div class="fixed top-0 inset-x-0 z-[60] bg-ink-900 text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-3 text-[11px] sm:text-xs">
+      <p class="flex items-center gap-2 min-w-0">
+        <span class="hidden sm:block w-1.5 h-1.5 rounded-full bg-brand-300 shrink-0"></span>
+        <span class="truncate"><strong class="font-extrabold">Modo Demonstração</strong> <span class="text-white/60">| Modelo desenvolvido por Projetos Disruptivos |</span></span>
+      </p>
+      <a href="../index.html" class="shrink-0 font-extrabold text-brand-300 hover:text-white transition-colors">← <span class="hidden sm:inline">Voltar para o site principal</span><span class="sm:hidden">Voltar</span></a>
+    </div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="mainHeader" class="fixed top-10 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/70 transition-shadow">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-[72px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-brand-600 text-xl shadow-lg shadow-brand-600/20" aria-hidden="true">🦷</span>
+        <span class="leading-tight">
+          <span class="block font-extrabold text-[15px] tracking-tight">Sorriso+</span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">Clínica Odontológica</span>
+        </span>
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#especialidades" class="hover:text-brand-700 transition-colors">Especialidades</a>
+        <a href="#atendimento" class="hover:text-brand-700 transition-colors">Atendimento</a>
+        <a href="#localizacao" class="hover:text-brand-700 transition-colors">Localização</a>
+        <a href="#contato" class="hover:text-brand-700 transition-colors">Contato</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <!-- WhatsApp oficial: 5562984498565 -->
+        <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-brand-700 transition-colors">Agendar consulta</a>
+        <button id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu" class="grid place-items-center w-10 h-10 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 lg:hidden">
+          <svg id="iconOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="iconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5 hidden"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pb-5 pt-2">
+      <a href="#especialidades" class="block py-3 text-sm font-semibold text-slate-700">Especialidades</a>
+      <a href="#atendimento" class="block py-3 text-sm font-semibold text-slate-700">Atendimento</a>
+      <a href="#localizacao" class="block py-3 text-sm font-semibold text-slate-700">Localização</a>
+      <a href="#contato" class="block py-3 text-sm font-semibold text-slate-700">Contato</a>
+      <!-- WhatsApp oficial: 5562984498565 -->
+      <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="mt-2 block rounded-xl bg-brand-600 px-4 py-3 text-center text-sm font-bold text-white">Agendar consulta</a>
+    </div>
+  </header>
+
+  <main id="top" class="pt-[104px] md:pt-[112px]">
+
+    <!-- ============ HERO ============ -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-blue-50/70 via-white to-white">
+      <div class="pointer-events-none absolute -top-28 -right-32 w-[30rem] h-[30rem] rounded-full bg-brand-200/30 blur-3xl"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3.5 py-1.5 text-xs font-bold text-brand-800 shadow-sm">Atendimento humanizado · Agende pelo WhatsApp</span>
+          <h1 class="mt-6 text-[2.1rem] leading-[1.13] sm:text-5xl font-extrabold tracking-tight">Um sorriso novo começa com uma <span class="text-brand-600">conversa.</span></h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">Cuidado com atenção, explicação antes de cada procedimento e agendamento rápido. Você escolhe o horário e a gente cuida do resto.</p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-6 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-brand-600/25 hover:bg-brand-700 transition-colors">Agendar pelo WhatsApp</a>
+            <a href="#especialidades" class="inline-flex items-center justify-center rounded-xl border-2 border-slate-200 bg-white px-6 py-4 text-sm sm:text-base font-bold text-slate-800 hover:border-brand-300 hover:bg-brand-50 transition-colors">Ver especialidades</a>
+          </div>
+          <div class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-500">
+            <span>✓ Atendimento personalizado</span>
+            <span>✓ Retorno pelo WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="reveal relative">
+          <div class="relative rounded-[2rem] bg-gradient-to-br from-brand-600 via-blue-600 to-blue-700 p-7 sm:p-10 shadow-soft overflow-hidden">
+            <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 15% 15%, white 0, transparent 40%), radial-gradient(circle at 85% 80%, white 0, transparent 35%)"></div>
+            <div class="relative grid place-items-center">
+              <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-[2.5rem] bg-white/95 grid place-items-center text-6xl sm:text-7xl shadow-xl rotate-[-4deg]">😁</div>
+            </div>
+            <div class="relative mt-8 grid grid-cols-2 gap-3">
+              <div class="rounded-2xl bg-white/15 backdrop-blur-sm p-4 text-white">
+                <p class="text-2xl font-extrabold">🕒</p>
+                <p class="mt-2 text-xs font-bold">Horário escolhido por você</p>
+              </div>
+              <div class="rounded-2xl bg-white/15 backdrop-blur-sm p-4 text-white">
+                <p class="text-2xl font-extrabold">💬</p>
+                <p class="mt-2 text-xs font-bold">Confirmação no WhatsApp</p>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -bottom-5 -left-2 sm:-left-5 rounded-2xl bg-white px-4 py-3 shadow-soft ring-1 ring-slate-200">
+            <p class="text-xs font-extrabold">Sua clínica, sua identidade</p>
+            <p class="text-[11px] text-slate-500">Modelo adaptável ao seu negócio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESPECIALIDADES ============ -->
+    <section id="especialidades" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal max-w-2xl">
+          <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand-700">O que oferecemos</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Especialidades para cada necessidade</h2>
+          <p class="mt-4 text-slate-600 text-base sm:text-lg">Estrutura simples de entender e fácil de adaptar à sua clínica.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="reveal rounded-3xl border border-slate-200 p-6 hover:border-brand-300 hover:shadow-soft transition-all">
+            <span class="grid place-items-center w-12 h-12 rounded-2xl bg-brand-50 text-2xl" aria-hidden="true">✨</span>
+            <h3 class="mt-5 font-extrabold text-lg">Limpeza e prevenção</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Check-up e limpeza para manter a saúde da boca em dia.</p>
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Tenho%20interesse%20em%20limpeza%20e%20prevenção." target="_blank" rel="noopener noreferrer" class="mt-5 inline-block text-sm font-bold text-brand-700 hover:text-brand-800">Agendar →</a>
+          </div>
+          <div class="reveal rounded-3xl border border-slate-200 p-6 hover:border-brand-300 hover:shadow-soft transition-all">
+            <span class="grid place-items-center w-12 h-12 rounded-2xl bg-brand-50 text-2xl" aria-hidden="true">🪥</span>
+            <h3 class="mt-5 font-extrabold text-lg">Clareamento</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Um sorriso mais claro com acompanhamento profissional.</p>
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Tenho%20interesse%20em%20clareamento%20dental." target="_blank" rel="noopener noreferrer" class="mt-5 inline-block text-sm font-bold text-brand-700 hover:text-brand-800">Agendar →</a>
+          </div>
+          <div class="reveal rounded-3xl border border-slate-200 p-6 hover:border-brand-300 hover:shadow-soft transition-all">
+            <span class="grid place-items-center w-12 h-12 rounded-2xl bg-brand-50 text-2xl" aria-hidden="true">🦷</span>
+            <h3 class="mt-5 font-extrabold text-lg">Implantes</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Reaproveite o espaço do dente perdido com segurança.</p>
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20informações%20sobre%20implantes." target="_blank" rel="noopener noreferrer" class="mt-5 inline-block text-sm font-bold text-brand-700 hover:text-brand-800">Agendar →</a>
+          </div>
+          <div class="reveal rounded-3xl border border-slate-200 p-6 hover:border-brand-300 hover:shadow-soft transition-all">
+            <span class="grid place-items-center w-12 h-12 rounded-2xl bg-brand-50 text-2xl" aria-hidden="true">😊</span>
+            <h3 class="mt-5 font-extrabold text-lg">Ortodontia</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Alinhamento do sorriso com acompanhamento de perto.</p>
+            <!-- WhatsApp oficial: 5562984498565 -->
+            <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20informações%20sobre%20ortodontia." target="_blank" rel="noopener noreferrer" class="mt-5 inline-block text-sm font-bold text-brand-700 hover:text-brand-800">Agendar →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ATENDIMENTO HUMANIZADO ============ -->
+    <section id="atendimento" class="py-16 md:py-24 bg-blue-50/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand-700">Como é o atendimento</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Você entende o que vai ser feito antes de começar.</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">Nada de pressa e nada de explicação complicada. A gente mostra, explica e só então segue com o que você concordou.</p>
+          <ul class="mt-8 space-y-4">
+            <li class="flex gap-3 text-sm sm:text-base text-slate-700"><span class="text-brand-600 font-extrabold">✓</span> Horário marcado pelo WhatsApp, sem espera longa.</li>
+            <li class="flex gap-3 text-sm sm:text-base text-slate-700"><span class="text-brand-600 font-extrabold">✓</span> Explicação clara sobre o tratamento e os valores.</li>
+            <li class="flex gap-3 text-sm sm:text-base text-slate-700"><span class="text-brand-600 font-extrabold">✓</span> Lembramento do retorno direto no seu celular.</li>
+            <li class="flex gap-3 text-sm sm:text-base text-slate-700"><span class="text-brand-600 font-extrabold">✓</span> Um lugar calmo, com atenção a quem está chegando.</li>
+          </ul>
+        </div>
+        <div class="reveal rounded-3xl bg-white p-6 sm:p-8 shadow-soft ring-1 ring-blue-100">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-slate-400">Sua primeira visita</p>
+          <div class="mt-6 space-y-5">
+            <div class="flex gap-4"><span class="grid place-items-center w-8 h-8 rounded-full bg-brand-600 text-white text-xs font-extrabold shrink-0">1</span><p class="text-sm text-slate-700"><strong class="block text-ink-900">Chama no WhatsApp</strong>Conte o que está sentindo ou o que deseja.</p></div>
+            <div class="flex gap-4"><span class="grid place-items-center w-8 h-8 rounded-full bg-brand-600 text-white text-xs font-extrabold shrink-0">2</span><p class="text-sm text-slate-700"><strong class="block text-ink-900">Escolhe o horário</strong>Você define o dia que funciona para você.</p></div>
+            <div class="flex gap-4"><span class="grid place-items-center w-8 h-8 rounded-full bg-brand-600 text-white text-xs font-extrabold shrink-0">3</span><p class="text-sm text-slate-700"><strong class="block text-ink-900">Chega e é atendido</strong>Explicação primeiro, tratamento depois.</p></div>
+          </div>
+          <!-- WhatsApp oficial: 5562984498565 -->
+          <a href="https://wa.me/5562984498565?text=Olá!%20Quero%20agendar%20minha%20primeira%20consulta." target="_blank" rel="noopener noreferrer" class="mt-8 block rounded-xl bg-brand-600 px-5 py-3.5 text-center text-sm font-bold text-white hover:bg-brand-700 transition-colors">Quero agendar minha consulta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section id="localizacao" class="py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <span class="text-xs font-extrabold uppercase tracking-[0.18em] text-brand-700">Onde encontrar</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">Fácil de chegar, fácil de encontrar.</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">Seu endereço aparece direto no Google Maps, com botão de traçar rota e telefone para ligar em um toque.</p>
+          <div class="mt-6 rounded-2xl bg-slate-50 p-5 text-sm text-slate-700">
+            <p class="font-extrabold">📍 Endereço da clínica</p>
+            <p class="mt-1 text-slate-500">Substitua este texto pelo endereço real da sua clínica.</p>
+          </div>
+          <!-- WhatsApp oficial: 5562984498565 -->
+          <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20saber%20o%20endereço%20e%20horários." target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-2 rounded-xl bg-brand-600 px-5 py-3.5 text-sm font-bold text-white hover:bg-brand-700 transition-colors">Pedir endereço e horários no WhatsApp</a>
+        </div>
+        <div class="reveal rounded-3xl overflow-hidden ring-1 ring-slate-200 shadow-soft">
+          <iframe class="demo-map w-full h-72 sm:h-96 block" src="https://www.google.com/maps?q=Trindade%2C%20GO&output=embed" title="Exemplo de mapa: Trindade-GO" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="bg-slate-50 px-4 py-3 text-center text-[11px] text-slate-500">Exemplo de localização: substitua pelo endereço real da clínica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section id="contato" class="bg-slate-50 py-16 md:py-20">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="reveal rounded-[2rem] bg-ink-900 text-white px-6 py-12 sm:px-12 sm:py-14">
+          <h2 class="text-3xl sm:text-4xl font-extrabold">Pronto para agendar?</h2>
+          <p class="mt-4 text-slate-300">Manda uma mensagem agora e escolha o melhor horário para você.</p>
+          <!-- WhatsApp oficial: 5562984498565 -->
+          <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex items-center justify-center rounded-xl bg-brand-500 px-7 py-4 text-sm sm:text-base font-extrabold text-white hover:bg-brand-600 transition-colors">Chamar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="border-t border-slate-200 bg-white py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="font-extrabold">Sorriso+ <span class="font-medium text-slate-500">| Clínica Odontológica</span></p>
+      <p class="mt-2 text-xs text-slate-400">Modelo demonstrativo desenvolvido por Projetos Disruptivos · <a href="../index.html" class="font-bold text-brand-700 hover:underline">Voltar ao site principal</a></p>
+      <p class="mt-1 text-xs text-slate-400">© <span data-year>2026</span>. Conteúdo ilustrativo deste modelo.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BOTÃO FLUTUANTE WHATSAPP ============ -->
+  <!-- WhatsApp oficial: 5562984498565 -->
+  <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 z-50 grid place-items-center w-14 h-14 rounded-full bg-brand-500 text-white shadow-xl shadow-brand-900/30 hover:bg-brand-600 active:scale-95 transition-all">
+    <span class="wa-ring absolute inset-0 rounded-full bg-brand-400" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" fill="currentColor" class="relative w-7 h-7" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.52 3.68-8.2 8.2-8.2 2.19 0 4.25.85 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.2 8.2Zm4.5-6.14c-.25-.12-1.45-.72-1.67-.8-.22-.08-.38-.12-.54.12-.16.25-.62.8-.76.97-.14.16-.28.18-.52.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.01-.38.11-.5.11-.11.25-.28.37-.42.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.4-.54-.41h-.46c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.59 4.12 3.63.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.21-.57.21-1.06.14-1.16-.06-.11-.22-.16-.47-.28Z"/></svg>
+  </a>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
