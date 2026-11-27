@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Projetos Disruptivos">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <path fill="#fff" d="M23 16h14a11 11 0 0 1 0 22H23v-7h13a4 4 0 0 0 0-8H23V16Z"/>
+  <rect x="23" y="16" width="8" height="32" rx="2" fill="#fff"/>
+  <circle cx="46" cy="46" r="4" fill="#fff"/>
+</svg>
