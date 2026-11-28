@@ -60,10 +60,9 @@
       });
     }
 
-    /* Criptografia e descriptografia da headline a cada 5 segundos */
+    /* Embaralha e restaura as letras da headline a cada 5 segundos */
     var heroTitle = document.getElementById('heroTitle');
     if (heroTitle) {
-      var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
       var segments = [];
 
       Array.prototype.forEach.call(heroTitle.childNodes, function (node) {
@@ -74,10 +73,29 @@
         }
       });
 
+      function shuffleWord(word) {
+        var letters = word.split('');
+        for (var i = letters.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var temp = letters[i];
+          letters[i] = letters[j];
+          letters[j] = temp;
+        }
+        return letters.join('');
+      }
+
       function encryptText(text) {
-        return text.replace(/[^\s]/g, function () {
-          return chars.charAt(Math.floor(Math.random() * chars.length));
-        });
+        var result;
+        var attempts = 0;
+
+        do {
+          result = text.split(/(\s+)/).map(function (part) {
+            return /^\s+$/.test(part) ? part : shuffleWord(part);
+          }).join('');
+          attempts++;
+        } while (result === text && attempts < 10);
+
+        return result;
       }
 
       function renderEncrypted() {

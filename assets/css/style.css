@@ -74,11 +74,18 @@ div[id="top"] {
 /* Flutuação discreta na primeira dobra */
 .float-panel { animation: floatSoft 7s ease-in-out infinite; }
 .float-chip  { animation: floatSoft 5.5s ease-in-out infinite; animation-delay: -2s; }
-.theme-hint-hand { animation: handFloat 1.5s ease-in-out infinite; transform-origin: bottom center; }
+.dark .theme-sun-neon {
+  color: #fcd34d;
+  animation: neonPulse 1.6s ease-in-out infinite;
+}
 
-@keyframes handFloat {
-  0%, 100% { transform: translateY(0) rotate(-10deg); }
-  50%      { transform: translateY(-5px) rotate(-10deg); }
+@keyframes neonPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 2px rgba(252, 211, 77, 0.75)) drop-shadow(0 0 6px rgba(252, 211, 77, 0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 5px rgba(252, 211, 77, 1)) drop-shadow(0 0 14px rgba(252, 211, 77, 0.7));
+  }
 }
 
 @keyframes floatSoft {
@@ -104,5 +111,5 @@ div[id="top"] {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1 !important; animation: none !important; translate: 0 0 !important; }
-  .float-panel, .float-chip, .wa-ring, .theme-hint-hand { animation: none !important; }
+  .float-panel, .float-chip, .wa-ring, .theme-sun-neon { animation: none !important; }
 }
