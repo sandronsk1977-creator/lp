@@ -36,6 +36,33 @@
       });
     }
 
+    /* Tema claro e noturno */
+    var themeBtn = document.getElementById('themeToggle');
+    if (themeBtn) {
+      var iconMoon = document.getElementById('themeIconMoon');
+      var iconSun = document.getElementById('themeIconSun');
+      var themeMeta = document.querySelector('meta[name="theme-color"]');
+
+      function applyTheme(isDark) {
+        document.documentElement.classList.toggle('dark', isDark);
+        themeBtn.setAttribute('aria-pressed', String(isDark));
+        themeBtn.setAttribute('aria-label', isDark ? 'Ativar modo claro' : 'Ativar modo noturno');
+        if (iconMoon) iconMoon.classList.toggle('hidden', isDark);
+        if (iconSun) iconSun.classList.toggle('hidden', !isDark);
+        if (themeMeta) themeMeta.setAttribute('content', isDark ? '#0b1220' : '#2563eb');
+      }
+
+      applyTheme(document.documentElement.classList.contains('dark'));
+
+      themeBtn.addEventListener('click', function () {
+        var isDark = !document.documentElement.classList.contains('dark');
+        applyTheme(isDark);
+        try {
+          localStorage.setItem('pd-theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+    }
+
     /* Revelação das seções ao rolar */
     var reveals = document.querySelectorAll('.reveal');
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

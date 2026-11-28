@@ -1,5 +1,6 @@
 /* Configuração visual compartilhada (carregada depois do CDN do Tailwind) */
 tailwind.config = {
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
