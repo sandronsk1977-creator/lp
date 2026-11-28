@@ -74,6 +74,12 @@ div[id="top"] {
 /* Flutuação discreta na primeira dobra */
 .float-panel { animation: floatSoft 7s ease-in-out infinite; }
 .float-chip  { animation: floatSoft 5.5s ease-in-out infinite; animation-delay: -2s; }
+.theme-hint-hand { animation: tapHint 1.6s ease-in-out infinite; transform-origin: bottom center; }
+
+@keyframes tapHint {
+  0%, 100% { transform: translate(0, 0) rotate(-10deg); }
+  50%      { transform: translate(-2px, -3px) rotate(-10deg); }
+}
 
 @keyframes floatSoft {
   0%, 100% { transform: translateY(0); }
@@ -98,5 +104,5 @@ div[id="top"] {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { opacity: 1 !important; animation: none !important; translate: 0 0 !important; }
-  .float-panel, .float-chip, .wa-ring { animation: none !important; }
+  .float-panel, .float-chip, .wa-ring, .theme-hint-hand { animation: none !important; }
 }

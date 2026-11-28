@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projetos Disruptivos | Sites e Suporte de T.I. em Trindade-GO</title>
   <meta name="description" content="Criação de sites rápidos que levam clientes ao seu WhatsApp e suporte técnico de T.I. presencial em Trindade-GO e região." />
-  <meta name="theme-color" content="#2563eb" />
+  <meta name="theme-color" content="#0b1220" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -13,7 +13,7 @@
   <script>document.documentElement.classList.add('js');</script>
   <script>
     try {
-      if (localStorage.getItem('pd-theme') === 'dark') document.documentElement.classList.add('dark');
+      if (localStorage.getItem('pd-theme') === 'light') document.documentElement.classList.remove('dark');
     } catch (e) {}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,9 +48,10 @@
       </div>
 
       <div class="flex items-center gap-2">
-        <button id="themeToggle" type="button" aria-label="Ativar modo noturno" aria-pressed="false" title="Alternar tema" class="grid place-items-center w-10 h-10 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors dark:border-slate-700 dark:text-slate-200 dark:hover:bg-ink-700">
-          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
-          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5 hidden" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <button id="themeToggle" type="button" aria-label="Ativar modo claro" aria-pressed="true" title="Alternar tema" class="relative grid place-items-center w-10 h-10 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition-colors dark:border-slate-700 dark:text-slate-200 dark:hover:bg-ink-700">
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 hidden" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="w-5 h-5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <span id="themeHintHand" class="theme-hint-hand pointer-events-none absolute -bottom-2 -right-2 hidden text-lg leading-none select-none dark:block" aria-hidden="true">☝️</span>
         </button>
         <!-- WhatsApp oficial: 5562984498565 -->
         <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20criação%20de%20sites%20e%20suporte%20de%20T.I." target="_blank" rel="noopener noreferrer" class="hidden xl:inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand-600/20 hover:bg-brand-700 transition-colors">
@@ -83,22 +84,22 @@
       <div class="pointer-events-none absolute -top-32 right-[-10rem] w-[32rem] h-[32rem] rounded-full bg-brand-200/30 blur-3xl"></div>
       <div class="pointer-events-none absolute bottom-0 left-[-12rem] w-[26rem] h-[26rem] rounded-full bg-blue-100/50 blur-3xl"></div>
 
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 lg:py-24 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16 lg:py-24 grid md:grid-cols-2 gap-8 md:gap-10 lg:gap-16 items-center">
         <div class="reveal">
           <span class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-3.5 py-1.5 text-xs font-bold text-brand-800 shadow-sm dark:border-brand-800 dark:bg-ink-800/80 dark:text-brand-200">
             <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>
             Atendimento presencial em Goiânia GO e Trindade GO
           </span>
 
-          <h1 class="mt-6 text-[2.15rem] leading-[1.12] sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight">
+          <h1 class="mt-5 text-[2.15rem] leading-[1.12] sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight">
             Faça sua empresa ser encontrada no <span class="text-brand-600">Google</span> e tenha suporte de T.I. ágil para o seu negócio.
           </h1>
 
-          <p class="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl dark:text-slate-300">
+          <p class="mt-4 text-base sm:text-lg leading-relaxed text-slate-600 max-w-xl dark:text-slate-300">
             Criamos páginas rápidas que atraem clientes direto para o seu WhatsApp e cuidamos do suporte técnico presencial da sua empresa em Trindade e região.
           </p>
 
-          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
             <!-- WhatsApp oficial: 5562984498565 -->
             <a href="https://wa.me/5562984498565?text=Olá!%20Gostaria%20de%20um%20diagnóstico%20gratuito%20para%20meu%20site%20e%20suporte%20de%20T.I." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-6 py-4 text-sm sm:text-base font-bold text-white shadow-xl shadow-brand-600/25 hover:bg-brand-700 active:scale-[.98] transition-all">
               Pedir Diagnóstico Gratuito no WhatsApp
@@ -109,7 +110,7 @@
             </a>
           </div>
 
-          <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500 dark:text-slate-400">
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-500 dark:text-slate-400">
             <span class="inline-flex items-center gap-2">
               <svg viewBox="0 0 20 20" fill="currentColor" class="w-4 h-4 text-brand-600" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0Z" clip-rule="evenodd"/></svg>
               Conversa sem compromisso
