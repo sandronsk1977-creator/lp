@@ -60,6 +60,55 @@
       });
     }
 
+    /* Criptografia e descriptografia da headline a cada 5 segundos */
+    var heroTitle = document.getElementById('heroTitle');
+    if (heroTitle) {
+      var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+      var segments = [];
+
+      Array.prototype.forEach.call(heroTitle.childNodes, function (node) {
+        if (node.nodeType === 3) {
+          segments.push({ node: node, text: node.nodeValue, isText: true });
+        } else if (node.nodeType === 1) {
+          segments.push({ node: node, text: node.textContent, isText: false });
+        }
+      });
+
+      function encryptText(text) {
+        return text.replace(/[^\s]/g, function () {
+          return chars.charAt(Math.floor(Math.random() * chars.length));
+        });
+      }
+
+      function renderEncrypted() {
+        segments.forEach(function (seg) {
+          if (seg.isText) seg.node.nodeValue = encryptText(seg.text);
+          else seg.node.textContent = encryptText(seg.text);
+        });
+        heroTitle.classList.add('is-encrypted');
+      }
+
+      function renderOriginal() {
+        segments.forEach(function (seg) {
+          if (seg.isText) seg.node.nodeValue = seg.text;
+          else seg.node.textContent = seg.text;
+        });
+        heroTitle.classList.remove('is-encrypted');
+      }
+
+      var isEncrypted = false;
+
+      function toggleEncryption() {
+        isEncrypted = !isEncrypted;
+        if (isEncrypted) renderEncrypted();
+        else renderOriginal();
+      }
+
+      renderEncrypted();
+      isEncrypted = true;
+      window.setInterval(toggleEncryption, 5000);
+    }
+
     /* Revelação das seções ao rolar */
     var reveals = document.querySelectorAll('.reveal');
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
