@@ -60,71 +60,83 @@
       });
     }
 
-    /* Embaralha e restaura as letras da headline a cada 5 segundos */
+    /* Animação de descriptografia da headline a cada 5 segundos */
     var heroTitle = document.getElementById('heroTitle');
-    if (heroTitle) {
+    var skipHeadlineMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (heroTitle && !skipHeadlineMotion) {
+      var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#$%&*@!<>/';
       var segments = [];
+      var totalChars = 0;
 
       Array.prototype.forEach.call(heroTitle.childNodes, function (node) {
         if (node.nodeType === 3) {
           segments.push({ node: node, text: node.nodeValue, isText: true });
+          totalChars += (node.nodeValue.match(/[^\s]/g) || []).length;
         } else if (node.nodeType === 1) {
           segments.push({ node: node, text: node.textContent, isText: false });
+          totalChars += (node.textContent.match(/[^\s]/g) || []).length;
         }
       });
 
-      function shuffleWord(word) {
-        var letters = word.split('');
-        for (var i = letters.length - 1; i > 0; i--) {
-          var j = Math.floor(Math.random() * (i + 1));
-          var temp = letters[i];
-          letters[i] = letters[j];
-          letters[j] = temp;
-        }
-        return letters.join('');
+      function randomChar() {
+        return chars.charAt(Math.floor(Math.random() * chars.length));
       }
 
-      function encryptText(text) {
-        var result;
-        var attempts = 0;
+      function renderFrame(locked) {
+        var index = 0;
 
-        do {
-          result = text.split(/(\s+)/).map(function (part) {
-            return /^\s+$/.test(part) ? part : shuffleWord(part);
-          }).join('');
-          attempts++;
-        } while (result === text && attempts < 10);
-
-        return result;
-      }
-
-      function renderEncrypted() {
         segments.forEach(function (seg) {
-          if (seg.isText) seg.node.nodeValue = encryptText(seg.text);
-          else seg.node.textContent = encryptText(seg.text);
+          var output = '';
+
+          for (var i = 0; i < seg.text.length; i++) {
+            var ch = seg.text.charAt(i);
+
+            if (/\s/.test(ch)) {
+              output += ch;
+            } else {
+              output += index < locked ? ch : randomChar();
+              index++;
+            }
+          }
+
+          if (seg.isText) seg.node.nodeValue = output;
+          else seg.node.textContent = output;
         });
-        heroTitle.classList.add('is-encrypted');
       }
 
-      function renderOriginal() {
+      function restoreTitle() {
         segments.forEach(function (seg) {
           if (seg.isText) seg.node.nodeValue = seg.text;
           else seg.node.textContent = seg.text;
         });
-        heroTitle.classList.remove('is-encrypted');
       }
 
-      var isEncrypted = false;
+      var decryptTimer = null;
 
-      function toggleEncryption() {
-        isEncrypted = !isEncrypted;
-        if (isEncrypted) renderEncrypted();
-        else renderOriginal();
+      function playDecrypt() {
+        if (decryptTimer) window.clearInterval(decryptTimer);
+
+        var start = Date.now();
+        var duration = 1100;
+
+        renderFrame(0);
+
+        decryptTimer = window.setInterval(function () {
+          var progress = Math.min((Date.now() - start) / duration, 1);
+          var locked = Math.floor(totalChars * progress);
+
+          renderFrame(locked);
+
+          if (progress >= 1) {
+            window.clearInterval(decryptTimer);
+            decryptTimer = null;
+            restoreTitle();
+          }
+        }, 40);
       }
 
-      renderEncrypted();
-      isEncrypted = true;
-      window.setInterval(toggleEncryption, 5000);
+      playDecrypt();
+      window.setInterval(playDecrypt, 5000);
     }
 
     /* Revelação das seções ao rolar */
