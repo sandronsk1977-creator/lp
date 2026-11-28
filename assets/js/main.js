@@ -57,9 +57,6 @@
       themeBtn.addEventListener('click', function () {
         var isDark = !document.documentElement.classList.contains('dark');
         applyTheme(isDark);
-        try {
-          localStorage.setItem('pd-theme', isDark ? 'dark' : 'light');
-        } catch (e) {}
       });
     }
 
